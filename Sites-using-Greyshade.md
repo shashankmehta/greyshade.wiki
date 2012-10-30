@@ -1,5 +1,5 @@
 | Blog name | Highlight color | link  |
 | --------- | --------------- | ----- |
-| Shashank Mehta | #2571B8 | [Blog shashankmehta.in](http://shashankmehta.in) |
-| Mike Murray | #DD4814 | [Blog mkmurray.com](http://mkmurray.com) |
+| Shashank Mehta | #2571B8 | [Blog - shashankmehta.in](http://shashankmehta.in) |
+| Mike Murray | #DD4814 | [Blog - mkmurray.com](http://mkmurray.com) |
 | Wesley Workman | #E1563F | (not deployed yet, will update link soon) |
