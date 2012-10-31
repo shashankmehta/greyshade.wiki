@@ -4,3 +4,4 @@
 | Mike Murray | #DD4814 | [Blog - mkmurray.com](http://mkmurray.com) |
 | Wesley Workman | #E1563F | (not deployed yet, will update link soon) |
 | Ramesh Sampath | #993300 | (working on it) |
+| Jonathan Willing | #A31220 | (not deployed) |
