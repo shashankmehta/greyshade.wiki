@@ -5,5 +5,5 @@
 | Wesley Workman | #E1563F | (not deployed yet, will update link soon) |
 | Ramesh Sampath | #993300 | (working on it) |
 | Jonathan Willing | #A31220 | (not deployed) |
-| Roger Ji | #846688 | [blog - Roger Ji](http://bugreg.github.com |
+| Roger Ji | #846688 | [blog - Roger Ji](http://bugreg.github.com) |
 | Stephanie Chang | #4CA729 | [Blog](http://stchangg.github.com/)
