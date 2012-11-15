@@ -4,7 +4,6 @@
 | Mike Murray | #DD4814 | [Blog - mkmurray.com](http://mkmurray.com) |
 | Wesley Workman | #E1563F | (not deployed yet, will update link soon) |
 | Ramesh Sampath | #993300 | (working on it) |
-| Jonathan Willing | #A31220 | (not deployed) |
 | Tom Purl | #FF8C00 | http://tompurl.com |
 | Roger Ji | #846688 | [blog - Roger Ji](http://bugreg.github.com) |
 | Stephanie Chang | #4CA729 | [Blog](http://stchangg.github.com/)
