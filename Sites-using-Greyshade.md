@@ -8,3 +8,4 @@
 | Roger Ji | #846688 | [blog - Roger Ji](http://bugreg.github.com) |
 | Stephanie Chang | #4CA729 | [Blog](http://stchangg.github.com/) |
 | Pablo Jimeno | #55CFF8 | [The Origin](http://blog.pablojimeno.com/)
+| Kwang Kim | #D65900 | [Blog](http://kwangbkim.com/)
