@@ -9,3 +9,4 @@
 | Stephanie Chang | #4CA729 | [Blog](http://stchangg.github.com/) |
 | Pablo Jimeno | #55CFF8 | [The Origin](http://blog.pablojimeno.com/)
 | Kwang Kim | #D65900 | [Blog](http://kwangbkim.com/)
+| Baz Scott | #F89614 | (working on it) |
