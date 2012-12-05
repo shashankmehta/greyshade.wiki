@@ -10,3 +10,4 @@
 | Pablo Jimeno | #55CFF8 | [The Origin](http://blog.pablojimeno.com/)
 | Kwang Kim | #D65900 | [Blog](http://kwangbkim.com/)
 | Baz Scott | #F89614 | (working on it) |
+| Adam stokes | #800000 | http://astokes.org |
