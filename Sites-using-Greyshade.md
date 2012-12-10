@@ -12,3 +12,4 @@
 | Baz Scott | #F89614 | (working on it) |
 | Adam stokes | #800000 | http://astokes.org |
 | Nicholas Karonji | #008838 | (working on it - will update) |
+| Alexey Tsvtekov | #1693A5| [Blog](http://typeinference.github.com/) |
