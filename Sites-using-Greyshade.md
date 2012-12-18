@@ -14,3 +14,4 @@
 | Nicholas Karonji | #008838 | (working on it - will update) |
 | Alexey Tsvtekov | #1693A5| [Blog](http://typeinference.github.com/) |
 | Anton Zujev | #FF6600| [Blog - anton.zujev.eu](http://anton.zujev.eu/blog/) |
+| Mark Starkman | #960314 | (working on it)
