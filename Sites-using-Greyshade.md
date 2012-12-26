@@ -17,3 +17,4 @@
 | Mark Starkman | #960314 | (working on it)
 | Krafft Prinzmetal | #d11b64 | http://thahipster.de/worscht/
 | Brian Leonard | #517F00 | http://bleonard.github.com |
+| Ben McCormick | #93000F | http://benmccormick.org |
