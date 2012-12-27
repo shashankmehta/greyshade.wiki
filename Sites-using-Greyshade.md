@@ -18,3 +18,4 @@
 | Krafft Prinzmetal | #d11b64 | http://thahipster.de/worscht/
 | Brian Leonard | #517F00 | http://bleonard.github.com |
 | Ben McCormick | #93000F | http://benmccormick.org |
+| David Singleton | #1474DD | working on it, will be [blog](http://blog.davidsingleton.org) |
