@@ -20,3 +20,4 @@
 | Ben McCormick | #93000F | http://benmccormick.org |
 | David Singleton | #1474DD | working on it, will be [blog](http://blog.davidsingleton.org) |
 | Anna Scar | #C14B0D | working on it | 
+| Soffolk zhu | #DD5C40 | http://zlx.github.com/ | 
