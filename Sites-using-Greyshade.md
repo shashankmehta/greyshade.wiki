@@ -24,3 +24,4 @@
 | Paul Carmody | #960D20 | (working on it) |
 | Andy Regan | #A2CD5A | (working on it) |
 | Nick Searcy | #DF0101 | nickrsearcy.com |
+| Brandon May | #799c78 | Work in progress [here](http://brandonbmay.com) |
