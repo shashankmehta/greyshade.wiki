@@ -25,4 +25,4 @@
 | Andy Regan | #A2CD5A | (working on it) |
 | Nick Searcy | #DF0101 | nickrsearcy.com |
 | Brandon May | #799c78 | Work in progress [here](http://brandonbmay.com) |
-| Carlos Amedee | #D2691E | Work in progress [Blog}(cagedmantis.com) |
+| Carlos Amedee | #D2691E | Work in progress [Blog](cagedmantis.com) |
