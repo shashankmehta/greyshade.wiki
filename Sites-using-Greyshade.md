@@ -27,3 +27,4 @@
 | Brandon May | #799c78 | Work in progress [here](http://brandonbmay.com) |
 | Carlos Amedee | #D2691E | Work in progress [Blog](http://cagedmantis.com) |
 | Carlos Henrique | #E89238 | http://cirdes.com.br |
+| Madhavrao Pachupate | #272727 | http://www.madhavrao.com/ |
