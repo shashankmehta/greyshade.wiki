@@ -26,7 +26,7 @@
 | Nick Searcy | #DF0101 | nickrsearcy.com |
 | Brandon May | #799c78 | Work in progress [here](http://brandonbmay.com) |
 | Carlos Amedee | #D2691E | Work in progress [Blog](http://cagedmantis.com) |
-| Carlos Henrique | #E89238 | http://cirdes.com.br |
+| Cirdes Henrique | #E89238 | http://cirdes.com.br |
 | Madhavrao Pachupate | #272727 | http://www.madhavrao.com/ |
 | Carsten Block | #258fb8 | (working on it) |
 | Ricardo Borelli | #33AAF5 | http://rabc.fences.com.br/ |
