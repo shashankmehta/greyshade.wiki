@@ -32,3 +32,4 @@
 | Ricardo Borelli | #33AAF5 | http://rabc.fences.com.br/ |
 | Scott Rogers | #6D80D9 | http://iamscottrogers.com |
 | Gabriel Luong | #A2C7F3 | Working on it |
+| Carlos Belizón | #2D91C3 | http://www.quim3ra.co.nr |
