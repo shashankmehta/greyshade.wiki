@@ -36,3 +36,4 @@
 | Claudia Kern | #A4F9E0 | (working on it) |
 | Mantas Vidutis | #d81417 | mvid.github.com |
 | Matthew Robertson | #556087 | http://matthewrobertson.org |
+| Marco A Morales | #14a9dd | http://www.marcoamorales.com |
