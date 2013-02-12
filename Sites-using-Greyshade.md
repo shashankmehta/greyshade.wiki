@@ -42,3 +42,4 @@
 | Andrew Frankel| #4682B4 | http://leknarf.net |
 | Marcelo Fabri | #3CB371 | (working on it) |
 | Tobias Bayer (Codebrickie) | #FF8000 | http://codebrickie.com |
+| David Desberg | #2aa198 | https://daviddesberg.com |
