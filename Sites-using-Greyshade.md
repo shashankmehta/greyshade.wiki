@@ -40,4 +40,5 @@
 | Ivo Nunes | #1D466E | http://www.ivonunes.net |
 | KP O'Toole | #669955 | http://www.zemmiph0bia.com |
 | Andrew Frankel| #4682B4 | http://leknarf.net |
-| Marcelo Fabri | #3CB371 | (working on it)
+| Marcelo Fabri | #3CB371 | (working on it) |
+| Tobias Bayer (Codebrickie) | #FF8000 | http://codebrickie.com |
