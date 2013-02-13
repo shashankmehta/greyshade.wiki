@@ -44,3 +44,4 @@
 | Tobias Bayer (Codebrickie) | #FF8000 | http://codebrickie.com |
 | David Desberg | #2aa198 | https://daviddesberg.com |
 | Halil Köklü | #2180a5 | http://halilkoklu.de |
+| Hugo Amorim | #1c578e | [Blog](http://hugolyra.com/) |
