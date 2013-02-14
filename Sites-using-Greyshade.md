@@ -45,3 +45,4 @@
 | David Desberg | #2aa198 | https://daviddesberg.com |
 | Halil Köklü | #2180a5 | http://halilkoklu.de |
 | Hugo Amorim | #1c578e | [Blog](http://hugolyra.com/) |
+| Benjamin Guillet | #FF8800 | http://benjaminguillet.com (not updated yet) |
