@@ -46,3 +46,4 @@
 | Halil Köklü | #2180a5 | http://halilkoklu.de |
 | Hugo Amorim | #1c578e | [Blog](http://hugolyra.com/) |
 | Benjamin Guillet | #FF8800 | http://benjaminguillet.com (not updated yet) |
+| Mark Rossetti | #2513ED | http://www.markarossetti.com/ |
