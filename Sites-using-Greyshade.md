@@ -47,3 +47,4 @@
 | Hugo Amorim | #1c578e | [Blog](http://hugolyra.com/) |
 | Benjamin Guillet | #FF8800 | http://benjaminguillet.com (not updated yet) |
 | Mark Rossetti | #2513ED | http://www.markarossetti.com/ |
+| Ke Wang | #1593C9 | http://iwangke.me/ |
