@@ -49,3 +49,4 @@
 | Mark Rossetti | #2513ED | http://www.markarossetti.com/ |
 | Ke Wang | #1593C9 | http://iwangke.me/ |
 | Bo Yu | #499CCF | http://yubo.info/ (not updated yet) |
+| Cristen Jones | #F7819F | (working on it) |
