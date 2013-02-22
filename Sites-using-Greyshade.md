@@ -51,3 +51,4 @@
 | Bo Yu | #499CCF | http://yubo.info/ (not updated yet) |
 | Cristen Jones | #F7819F | (working on it) |
 | Ballreiter | #40842E | (working on it) |
+| The Red Gem of Programming | red | http://aavalam.github.com/aavalam |
