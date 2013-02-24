@@ -53,3 +53,4 @@
 | Ballreiter | #40842E | (working on it) |
 | The Red Gem of Programming | red | http://aavalam.github.com/aavalam |
 | Steven Van Bael | #dd4a38 | http://vbsteven.com |
+| Polonic | #4a38dd | http://polonic.github.com |
