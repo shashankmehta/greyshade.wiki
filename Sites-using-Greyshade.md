@@ -55,3 +55,4 @@
 | Steven Van Bael | #dd4a38 | http://vbsteven.com |
 | Polonic | #4a38dd | http://polonic.github.com |
 | Roeyb| #fa5623| http://roeyb.github.com |
+| Philip De Smedt | #CE5010 | http://www.rubysnippets.com |
