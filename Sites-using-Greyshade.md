@@ -57,3 +57,4 @@
 | Roeyb| #fa5623| http://roeyb.github.com |
 | Philip De Smedt | #CE5010 | [Blog - Ruby Snippets](http://www.rubysnippets.com) |
 | Todd Pickell | #9A8FBA | http://myappleguy.github.com |
+| Jin Chi | #1062A3 | http://blog.san3ye.com
