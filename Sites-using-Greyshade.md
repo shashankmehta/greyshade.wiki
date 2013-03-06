@@ -59,5 +59,5 @@
 | Todd Pickell | #9A8FBA | http://myappleguy.github.com |
 | Jin Chi | #1062A3 | http://san3ye.com |
 | Chee Zhang | #FF9700 | http://qinix.com |
-| Austin Schaefer | #B40000 | http://infinitedragons.com (transition in progress) |
+| Austin Schaefer | #B40000 | http://infinitedragons.com |
 | Ryan Harter | #501987 | (In Progress)|
