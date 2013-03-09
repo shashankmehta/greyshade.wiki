@@ -64,3 +64,4 @@
 | Praxmatig | #000000 | [Praxmatig](http://www.praxmatig.com) |
 | Peter Berkenbosch | #BF0013 | [peterberkenbosch.nl](http://peterberkenbosch.nl) |
 | Tsuyoshi Ozawa| #77BBFF | oza.github.com
+| AJ Bourg | #FF5800 | [blog.ajbourg.com](http://blog.ajbourg.com) (coming soon)
