@@ -63,3 +63,4 @@
 | Ryan Harter | #501987 | (In Progress)|
 | Praxmatig | #000000 | [Praxmatig](http://www.praxmatig.com) |
 | Peter Berkenbosch | #BF0013 | [peterberkenbosch.nl](http://peterberkenbosch.nl) |
+| Tsuyoshi Ozawa| #77BBFF | oza.github.com
