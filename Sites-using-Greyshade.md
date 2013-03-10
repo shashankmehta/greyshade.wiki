@@ -66,3 +66,4 @@
 | Tsuyoshi Ozawa| #77BBFF | oza.github.com
 | AJ Bourg | #FF5800 | [blog.ajbourg.com](http://blog.ajbourg.com) (coming soon)
 | Antonio Lorusso | #AEA79F | [antoniolorusso.com](http://antoniolorusso.com)
+| Junerey Casuga | #7362AC | [Blog - junereycasuga.github.com](http://junereycasuga.github.com)
