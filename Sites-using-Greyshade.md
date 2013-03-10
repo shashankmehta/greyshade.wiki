@@ -65,4 +65,4 @@
 | Peter Berkenbosch | #BF0013 | [peterberkenbosch.nl](http://peterberkenbosch.nl) |
 | Tsuyoshi Ozawa| #77BBFF | oza.github.com
 | AJ Bourg | #FF5800 | [blog.ajbourg.com](http://blog.ajbourg.com) (coming soon)
-| Antonio Lorusso | #5E2750 | [antoniolorusso.com](http://antoniolorusso.com)
+| Antonio Lorusso | #AEA79F | [antoniolorusso.com](http://antoniolorusso.com)
