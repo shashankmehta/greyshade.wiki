@@ -61,7 +61,7 @@
 | Chee Zhang | #FF9700 | http://qinix.com |
 | Austin Schaefer | #B40000 | http://infinitedragons.com |
 | Ryan Harter | #501987 | (In Progress)|
-| Praxmatig | #000000 | [Praxmatig](http://www.praxmatig.com) |
+| Praxmatig | #C9B351 | [Praxmatig](http://www.praxmatig.com) |
 | Peter Berkenbosch | #BF0013 | [peterberkenbosch.nl](http://peterberkenbosch.nl) |
 | Tsuyoshi Ozawa| #77BBFF | oza.github.com
 | AJ Bourg | #FF5800 | [blog.ajbourg.com](http://blog.ajbourg.com) (coming soon)
