@@ -71,3 +71,4 @@
 | Matthew Capewell | #47a3da | [matthewcapewell.com](http://matthewcapewell.com/)
 | Sonak Patel | #44749D | [Blog](http://sonakpatel.co.uk)
 | Amin Bandali | #D3135A | [aminbandali.github.com](http://aminbandali.github.com/)
+| Austin Schaefer (again) | #FFBAA3 | in progress
