@@ -72,3 +72,4 @@
 | Sonak Patel | #44749D | [Blog](http://sonakpatel.co.uk)
 | Amin Bandali | #D3135A | [aminbandali.github.com](http://aminbandali.github.com/)
 | Austin Schaefer (again) | #FFBAA3 | in progress
+| Simon Bailey | #238db7 | [newtriks.com](http://newtriks.com) (theme implementation in progress)
