@@ -70,7 +70,7 @@
 | prydonius | #51618e | [Blog - prydoni.us](http://prydoni.us/)
 | Matthew Capewell | #47a3da | [matthewcapewell.com](http://matthewcapewell.com/)
 | Sonak Patel | #44749D | [Blog](http://sonakpatel.co.uk)
-| Amin Bandali | #D3135A | [aminbandali.github.com](http://aminbandali.github.com/)
+| Amin Bandali | #D3135A | [aminbandali.com/blog](http://aminbandali.com/blog)
 | Austin Schaefer (again) | #FFBAA3 | in progress
 | Simon Bailey | #238db7 | [newtriks.com](http://newtriks.com) (theme implementation in progress)
 | Fuming Shih | #FF8533 | [fumingshih.github.com](http://fumingshih.github.com/)
