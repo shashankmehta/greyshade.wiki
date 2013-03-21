@@ -75,3 +75,4 @@
 | Simon Bailey | #238db7 | [newtriks.com](http://newtriks.com) (theme implementation in progress)
 | Fuming Shih | #FF8533 | [fumingshih.github.com](http://fumingshih.github.com/)
 | Jason Lawer | #006666 | jlawer.github.com 
+| Lincoln Lee | #CC9900 | [http://linc01n.github.com](http://linc01n.github.com)
