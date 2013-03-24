@@ -71,7 +71,7 @@
 | Matthew Capewell | #47a3da | [matthewcapewell.com](http://matthewcapewell.com/)
 | Sonak Patel | #44749D | [Blog](http://sonakpatel.co.uk)
 | Amin Bandali | #D3135A | [aminbandali.com](http://aminbandali.com)
-| Austin Schaefer (again) | #FFBAA3 | in progress
+| Austin Schaefer (again) | #FFBAA3 | [Just Enough Common Sense](http://justenough.cc)
 | Simon Bailey | #238db7 | [newtriks.com](http://newtriks.com) (theme implementation in progress)
 | Fuming Shih | #FF8533 | [fumingshih.github.com](http://fumingshih.github.com/)
 | Jason Lawer | #006666 | jlawer.github.com 
