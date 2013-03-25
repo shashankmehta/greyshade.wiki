@@ -77,3 +77,4 @@
 | Jason Lawer | #006666 | jlawer.github.com 
 | Lincoln Lee | #CC9900 | [http://linc01n.github.com](http://linc01n.github.com)
 | Moises Brenes | #000000 | [http://gin.github.com](http://gin.github.com)
+| John ZuHone | #3B5998 | [http://jzuhone.com](http://jzuhone.com)
