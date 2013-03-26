@@ -79,3 +79,4 @@
 | Moises Brenes | #000000 | [http://gin.github.com](http://gin.github.com)
 | John ZuHone | #3B5998 | [http://jzuhone.com](http://jzuhone.com)
 | Mike Everhart | #16396A | (working on it)
+| Victor Oleinikov | #75D175 | [Blog](http://voleinikov.com)
