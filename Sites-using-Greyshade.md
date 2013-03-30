@@ -82,3 +82,4 @@
 | Victor Oleinikov | #75D175 | [Blog](http://voleinikov.com)
 | Tega McKinney | #578ec1 | (working on it)
 | OneV's Den | #7C2020 | [http://blog.onevcat.com](http://blog.onevcat.com)
+| Thibaud Lepretre | #ce5252 | (working on it)
