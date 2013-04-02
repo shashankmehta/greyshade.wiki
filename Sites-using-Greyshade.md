@@ -85,3 +85,4 @@
 | Thibaud Lepretre | #ce5252 | (working on it)
 | Dawid Pogorzelski | #A9C5C8| (working on it)
 | Ryan Wood | #FF7300 | [http://blog.ryanwood.com](blog.ryanwood.com)
+| Roy van der Meij | #EB4517 | [royvandermeij.com](http://royvandermeij.com)
