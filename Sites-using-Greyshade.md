@@ -88,3 +88,4 @@
 | Roy van der Meij | #EB4517 | [royvandermeij.com](http://royvandermeij.com)
 | Dan Zajdband | #A69583 | [zajdband.com.ar](http://zajdband.com.ar)
 | Prateek Srivastava | #0099CC | [f2prateek.com](http://f2prateek.com)
+| Danijel James | #0086B3 | (working on it)
