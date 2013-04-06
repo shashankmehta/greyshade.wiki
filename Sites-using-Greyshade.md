@@ -90,3 +90,4 @@
 | Prateek Srivastava | #0099CC | [f2prateek.com](http://f2prateek.com)
 | Danijel James | #0086B3 | (working on it)
 | Geek Reaper | #007ca6 | (working on it)
+| Cassie Yu's Blog | #b82570 | (working on it)
