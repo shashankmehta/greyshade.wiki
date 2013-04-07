@@ -92,3 +92,4 @@
 | Geek Reaper | #007ca6 | (working on it)
 | Cassie Yu's Blog | #b82570 | (working on it)
 | Breaking The 5thWall | #fdf6e3 | [blog.the5thwall.net](http://blog.the5thwall.net)
+| John Kelly Ferguson | 5B56F0 | [Must Love Code](http://mustlovecode.com)
