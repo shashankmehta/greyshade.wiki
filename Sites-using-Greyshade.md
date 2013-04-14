@@ -96,3 +96,4 @@
 | Song Gao | #4183C4 | [blog.song.gao.io](http://blog.song.gao.io)
 | Alex Onsager | #B85C5A | (working on it)
 | Matt Stauffer | #d55918 | [MattStauffer.co](http://mattstauffer.co/)
+| Ryan Moser | #EBA75E | (working on it)
