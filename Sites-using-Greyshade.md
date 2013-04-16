@@ -98,4 +98,3 @@
 | Matt Stauffer | #d55918 | [MattStauffer.co](http://mattstauffer.co/)
 | Ryan Moser | #EBA75E | (working on it)
 | Greg Salt | #062440 | (working on it)
-| Bobo Shone | #143581 | (working on it)
