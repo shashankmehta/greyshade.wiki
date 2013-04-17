@@ -99,3 +99,4 @@
 | Ryan Moser | #EBA75E | (working on it)
 | Greg Salt | #062440 | (working on it)
 | Alex Bradley | #2b025b | (working on it)
+| VictoryZhang | #8f8b19 | (working on it)
