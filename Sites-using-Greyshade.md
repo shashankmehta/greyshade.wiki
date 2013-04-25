@@ -102,3 +102,4 @@
 | VictoryZhang | #8f8b19 | [Victory's Blog](http://woerwosi.com/blog)
 | Richard Bishop | #de7812 | [Rubiquity](http://rubiquity.com)
 | Ikram Uddin | #009acc | (working on it)
+| Handrus Nogueira | #fd5100 | (blog) handrus.com
