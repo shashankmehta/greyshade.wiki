@@ -103,3 +103,4 @@
 | Richard Bishop | #de7812 | [Rubiquity](http://rubiquity.com)
 | Ikram Uddin | #009acc | (working on it)
 | Handrus Nogueira | #fd5100 | [Blog - handrus.com](http://www.handrus.com)
+| Jonathan Petitcolas | #bb2525 | (working on it)
