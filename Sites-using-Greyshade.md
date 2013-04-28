@@ -105,4 +105,5 @@
 | Handrus Nogueira | #fd5100 | [Blog - handrus.com](http://www.handrus.com)
 | Jonathan Petitcolas | #bb2525 | (working on it)
 | Kevin Green | #2b6eB8 | [kvngrn.com](http://www.kvngrn.com)
+| Rudy Jauregui | #0099FF | [Blog Teknicity](http://blog.teknicity.net)
 | Bob Breznak | #33CCFF | (working on it)
