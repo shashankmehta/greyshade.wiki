@@ -108,3 +108,4 @@
 | Rudy Jauregui | #0099FF | [Blog Teknicity](http://blog.teknicity.net)
 | Bob Breznak | #33CCFF | (working on it)
 | Juan Ugalde | #009900 | (working on it)
+| Cho Kim | #6A7F97 | (working on it)
