@@ -110,3 +110,4 @@
 | Juan Ugalde | #009900 | (working on it)
 | Cho Kim | #6A7F97 | (working on it)
 | Josh Wilson | #028482 | [jwils.me](http://jwils.me)
+| Rodolfo Ferreira | #4DA83A | [rodolfoferreira.com.br](http://rodolfoferreira.com.br)
