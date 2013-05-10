@@ -112,3 +112,4 @@
 | Josh Wilson | #028482 | [jwils.me](http://jwils.me)
 | Rodolfo Ferreira | #4DA83A | [rodolfoferreira.com.br](http://rodolfoferreira.com.br)
 | Ryan Jones | #34CCFE | (working on it)
+| Frederico Spengler | #52AEFF | [Fred's Coding Blog](http://fspengler.github.io)
