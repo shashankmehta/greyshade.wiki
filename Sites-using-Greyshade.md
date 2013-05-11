@@ -114,4 +114,3 @@
 | Ryan Jones | #34CCFE | (working on it)
 | Frederico Spengler | #52AEFF | [Fred's Coding Blog](http://fspengler.github.io)
 | Nick Hammond | #61b329 | [Nick Hammond](http://www.nickhammond.com)
-| Martin Brée | #00CC00 | [Martin Brée](http://martinbree.eu)
