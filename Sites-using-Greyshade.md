@@ -117,3 +117,4 @@
 | Alec Turnbull | #e95014 | [Alec Turnbull(http://www.alecturnbull.com)
 | Alessandro Andrioni | #cc6600 | [\(meta|mathe\)mathematics](http://andrioni.github.io)
 | Olivier Audard | #4B76A4 | [dhar.fr](http://www.dhar.fr)
+| Chris Hart | #c5cb7e | (working on it)
