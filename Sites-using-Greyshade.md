@@ -115,3 +115,4 @@
 | Frederico Spengler | #52AEFF | [Fred's Coding Blog](http://fspengler.github.io)
 | Nick Hammond | #61b329 | [Nick Hammond](http://www.nickhammond.com)
 | Alec Turnbull | #e95014 | [Alec Turnbull(http://www.alecturnbull.com)
+| Alessandro Andrioni | #cc6600 | [\(meta|mathe\)mathematics](http://andrioni.github.io)
