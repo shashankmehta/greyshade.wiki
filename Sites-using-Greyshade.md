@@ -118,3 +118,4 @@
 | Alessandro Andrioni | #cc6600 | [\(meta|mathe\)mathematics](http://andrioni.github.io)
 | Olivier Audard | #4B76A4 | [dhar.fr](http://www.dhar.fr)
 | Chris Hart | #c5cb7e | (working on it)
+| Daniel Quan | #2ecc71 | [Daniel Quan's blog](http://djquan.github.io)
