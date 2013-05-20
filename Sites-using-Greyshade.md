@@ -108,6 +108,7 @@
 | Rudy Jauregui | #0099FF | [Blog Teknicity](http://blog.teknicity.net)
 | Bob Breznak | #33CCFF | (working on it)
 | Juan Ugalde | #009900 | (working on it)
+| Phil Bennett | #d5741e | http://www.happyaccidents.me
 | Cho Kim | #6A7F97 | (working on it)
 | Josh Wilson | #028482 | [jwils.me](http://jwils.me)
 | Rodolfo Ferreira | #4DA83A | [rodolfoferreira.com.br](http://rodolfoferreira.com.br)
