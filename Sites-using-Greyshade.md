@@ -120,3 +120,4 @@
 | Chris Hart | #c5cb7e | (working on it)
 | Daniel Quan | #2ecc71 | [Daniel Quan's blog](http://djquan.github.io)
 | Floyd Price | #222 | [Floydprice.com](http://www.floydprice.com)
+| Sam Schooler | #C02942 | [Sam Schooler](http://sam.mycube.co)
