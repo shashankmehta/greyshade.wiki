@@ -125,3 +125,4 @@
 | Bryan Wong | #fc5f4a | [unconventional.co](http://www.unconventional.co/)
 | Junchen Xia | #cc0000 | [TIOM](http://www.onlimii.com/)
 | Piotr Buda | #268bd2 | [Piotr Buda's blog](http://piotrbuda.eu)
+| Felix Cheruiyot | #d04e38 | [Coding for Humans](http://felixcheruiyot.com)
