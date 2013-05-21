@@ -124,3 +124,4 @@
 | Sam Schooler | #C02942 | [Sam Schooler](http://sam.mycube.co)
 | Bryan Wong | #fc5f4a | [unconventional.co](http://www.unconventional.co/)
 | Junchen Xia | #cc0000 | [TIOM](http://www.onlimii.com/)
+| Piotr Buda | #268bd2 | [Piotr Buda's blog](http://piotrbuda.eu)
