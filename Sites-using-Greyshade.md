@@ -2,6 +2,7 @@
 | :-------: | :-------------: | :---: |
 | Shashank Mehta | #2571B8 | [Blog - shashankmehta.in](http://shashankmehta.in) |
 | Mike Murray | #DD4814 | [Blog - mkmurray.com](http://mkmurray.com) |
+| Leandro Ferreira | #669956 | [Blog - leandrosf.com](http://leandrosf.com) |
 | Wesley Workman | #E1563F | (not deployed yet, will update link soon) |
 | Ramesh Sampath | #993300 | (working on it) |
 | Tom Purl | #FF8C00 | http://tompurl.com |
@@ -127,4 +128,3 @@
 | Piotr Buda | #268bd2 | [Piotr Buda's blog](http://piotrbuda.eu)
 | Felix Cheruiyot | #d04e38 | [Coding for Humans](http://felixcheruiyot.com)
 | @samwize | #1DBE49 | [@samwize](http://samwize.com)
-
