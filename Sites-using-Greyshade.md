@@ -129,4 +129,4 @@
 | Felix Cheruiyot | #d04e38 | [Coding for Humans](http://felixcheruiyot.com)
 | @samwize | #1DBE49 | [@samwize](http://samwize.com)
 | Shikhar Sharma | #23D640 | (working on it)
-| Diego Curbelo | #008fd5 | [Blog - diego.curbelo.com](diego.curbelo.com)
+| Diego Curbelo | #008fd5 | [Diego's Blog](diegocurbelo.github.com)
