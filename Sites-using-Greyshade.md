@@ -128,5 +128,5 @@
 | Piotr Buda | #268bd2 | [Piotr Buda's blog](http://piotrbuda.eu)
 | Felix Cheruiyot | #d04e38 | [Coding for Humans](http://felixcheruiyot.com)
 | @samwize | #1DBE49 | [@samwize](http://samwize.com)
-| Shikhar Sharma | #23D640 | (working on it)
+| Shikhar Sharma | #23D640 | [Shikhar's Blog](http://blog.shikharsharma.com)
 | Diego Curbelo | #008fd5 | [Diego's Blog](http://diego.curbelo.com)
