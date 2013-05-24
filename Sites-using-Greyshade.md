@@ -130,3 +130,4 @@
 | @samwize | #1DBE49 | [@samwize](http://samwize.com)
 | Shikhar Sharma | #23D640 | [Shikhar's Blog](http://blog.shikharsharma.com)
 | Diego Curbelo | #008fd5 | [Diego's Blog](http://diego.curbelo.com)
+| Lino Helms | #00dddd | [blog.lino.io](http://blog.lino.io)
