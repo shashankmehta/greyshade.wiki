@@ -131,3 +131,4 @@
 | Shikhar Sharma | #23D640 | [Shikhar's Blog](http://blog.shikharsharma.com)
 | Diego Curbelo | #008fd5 | [Diego's Blog](http://diego.curbelo.com)
 | Lino Helms | #00dddd | [blog.lino.io](http://blog.lino.io)
+| @chendo | #194bb6 | [chen.do](http://chen.do)
