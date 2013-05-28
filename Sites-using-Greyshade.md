@@ -133,3 +133,4 @@
 | Lino Helms | #00dddd | [blog.lino.io](http://blog.lino.io)
 | @chendo | #194bb6 | [chen.do](http://chen.do)
 | Hugo Habel | #808080 | (working on it)
+| Manu S Ajith | #373848 | [Codingarena](http://blog.codingarena.in) (In Progress)
