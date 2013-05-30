@@ -137,3 +137,4 @@
 | Mike Munroe | #093b44 | [blog.munroegroupsolutions.com](http://blog.munroegroupsolutions.com) (In Progress)
 | Qing Wang | #DB4105 | (In Progress)
 | Gerard Martin | #DB4DDB | (in progress)
+| Adam Magan | #3f79e1 | (Work in Progress)
