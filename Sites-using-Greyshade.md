@@ -139,4 +139,4 @@
 | Gerard Martin | #DB4DDB | (in progress)
 | Adam Magan | #3f79e1 | (Work in Progress)
 | Julian Garcia | #0D589E | juliangarcia.github.io
-| Dimiter Shalvardjiev | #FFCC99 | jinx.bot.nu
+| Dimiter Shalvardjiev | #990033 | jinx.bot.nu
