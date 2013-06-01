@@ -140,3 +140,4 @@
 | Adam Magan | #3f79e1 | (Work in Progress)
 | Julian Garcia | #0D589E | juliangarcia.github.io
 | Dimiter Shalvardjiev | #990033 | jinx.bot.nu
+| Parasquid | #00BFFF | WIP
