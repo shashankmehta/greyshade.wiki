@@ -141,3 +141,4 @@
 | Julian Garcia | #0D589E | juliangarcia.github.io
 | Dimiter Shalvardjiev | #990033 | jinx.bot.nu
 | Parasquid | #00BFFF | WIP
+| Jose Domingo Lopez | #e28734 | [blog.josedomingolopez.com](http://blog.josedomingolopez.com)
