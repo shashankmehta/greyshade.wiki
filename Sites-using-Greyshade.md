@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Gwyn Price | #F88017 | http://sportdocs.org |
 | Shashank Mehta | #2571B8 | [Blog - shashankmehta.in](http://shashankmehta.in) |
 | Mike Murray | #DD4814 | [Blog - mkmurray.com](http://mkmurray.com) |
 | Leandro Ferreira | #669956 | [Blog - leandrosf.com](http://leandrosf.com) |
