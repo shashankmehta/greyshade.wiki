@@ -145,3 +145,4 @@
 | Jose Domingo Lopez | #e28734 | [blog.josedomingolopez.com](http://blog.josedomingolopez.com)
 | Shabbir R Hassanally | #D8D8D8 | [shabbir.tech.hassanally.net](http://shabbir.tech.hassanally.net)
 | Andrew H. Thomas | #D35400 | WIP
+| Chris Fitzpatrick | #b58900 | [The Janitor](http://janitor.se)
