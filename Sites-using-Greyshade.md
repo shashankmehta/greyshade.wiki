@@ -147,3 +147,4 @@
 | Andrew H. Thomas | #D35400 | WIP
 | Chris Fitzpatrick | #b58900 | [The Janitor](http://janitor.se)
 | Sriram Iyer | #0080ff | [Blog - Sriram Iyer](http://sriramiyer.net)
+| Lucas da Cunha | #f50808 | (Work in Progress)
