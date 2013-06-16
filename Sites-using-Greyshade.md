@@ -83,7 +83,7 @@
 | Mike Everhart | #16396A | (working on it)
 | Victor Oleinikov | #75D175 | [Blog](http://voleinikov.com)
 | Tega McKinney | #578ec1 | (working on it)
-| OneV's Den | #7C2020 | [http://blog.onevcat.com](http://onevcat.com)
+| Wei Wang | #7C2020 | [OneV's Den](http://onevcat.com)
 | Thibaud Lepretre | #ce5252 | (working on it)
 | Dawid Pogorzelski | #A9C5C8| (working on it)
 | Ryan Wood | #FF7300 | [http://blog.ryanwood.com](blog.ryanwood.com)
@@ -150,3 +150,4 @@
 | Lucas da Cunha | #f50808 | (Work in Progress)
 | cxfksword | #008DD3 | (Work in Progress)
 | panchoov | #FA6900 | (Work in Progress)
+| yumigi | #F39C8F | [Yumigi's Blog](http://yy.onevcat.com)
