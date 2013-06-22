@@ -152,3 +152,4 @@
 | cxfksword | #008DD3 | (Work in Progress)
 | panchoov | #FA6900 | (Work in Progress)
 | yumigi | #F39C8F | [Yumigi's Blog](http://yy.onevcat.com)
+| Mat Sumpter | #2EB6DB | [Mat's Blog](http://www.matsumpter.com/)
