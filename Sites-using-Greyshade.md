@@ -154,3 +154,4 @@
 | yumigi | #F39C8F | [Yumigi's Blog](http://yy.onevcat.com)
 | Mat Sumpter | #2EB6DB | [Mat's Blog](http://www.matsumpter.com/)
 | Tom Savage | #1ba5e0 | [Blog - tcsavage.github.io](http://tcsavage.github.io)
+| Yimin | #adeec3 | (Work in pregress)
