@@ -156,3 +156,4 @@
 | Tom Savage | #1ba5e0 | [Blog - tcsavage.github.io](http://tcsavage.github.io)
 | Yimin | #177f75 | (Work in progress)
 | Sleepless Byte | #D32735 | [Blog - sleeplessbyte.com](http://sleeplessbyte.com/) by Derk-Jan Karrenbeld
+| Lars Cromley | #D55B2C | [paniksrvr.info - coming soon] (http://paniksrvr.info/) by Lars Cromley
