@@ -154,5 +154,5 @@
 | yumigi | #F39C8F | [Yumigi's Blog](http://yy.onevcat.com)
 | Mat Sumpter | #2EB6DB | [Mat's Blog](http://www.matsumpter.com/)
 | Tom Savage | #1ba5e0 | [Blog - tcsavage.github.io](http://tcsavage.github.io)
-| Yimin | #177f75 | (Work in pregress)
-| Derk-Jan Karrenbeld | #D32735 | (Work in Progress)
+| Yimin | #177f75 | (Work in progress)
+| Sleepless Byte | #D32735 | [Blog - sleeplessbyte.com](http://sleeplessbyte.com/) by Derk-Jan Karrenbeld
