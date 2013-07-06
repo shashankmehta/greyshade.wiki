@@ -161,3 +161,4 @@
 | Nathan Shaughnessy | #1B3B8C | [www.synacron.com](http://www.synacron.com/)
 | Eric Gong | #1D1F21 | egong.github.io |
 | Chris Keele | #762EB2 | [Blog: chriskeele.com](http://chriskeele.com)
+| Stefan Legien | #128A3E | [blog.workdsk.de](http://blog.workdsk.de)
