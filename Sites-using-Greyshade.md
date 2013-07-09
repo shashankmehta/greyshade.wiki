@@ -162,4 +162,4 @@
 | Eric Gong | #1D1F21 | egong.github.io |
 | Chris Keele | #762EB2 | [Blog: chriskeele.com](http://chriskeele.com)
 | Stefan Legien | #0D6AFF | [blog.workdsk.de](http://blog.workdsk.de)
-| resugary | #3b76a5 | [resugry's blog](http://resugary.github.io)
+| resugary | #3b76a5 | [resugary's blog](http://resugary.github.io)
