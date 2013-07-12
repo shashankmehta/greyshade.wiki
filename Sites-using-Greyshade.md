@@ -163,3 +163,4 @@
 | Stefan Legien | #0D6AFF | [blog.workdsk.de](http://blog.workdsk.de)
 | resugary | #3b76a5 | [resugary's blog](http://resugary.github.io)
 | mabbl | #FF9500 | [mabbl's blog](http://mabbl.github.io)
+| mplewis | #052530 | [Blog: Kestrel Development](http://www.mplewis.com/octopress/)
