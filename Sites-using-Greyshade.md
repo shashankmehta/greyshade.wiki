@@ -33,7 +33,6 @@
 | Madhavrao Pachupate | #272727 | http://www.madhavrao.com/ |
 | Carsten Block | #258fb8 | (working on it) |
 | Ricardo Borelli | #33AAF5 | http://rabc.fences.com.br/ |
-| Scott Rogers | #6D80D9 | http://iamscottrogers.com |
 | Gabriel Luong | #A2C7F3 | http://gabrielluong.com |
 | Carlos Belizón | #2D91C3 | http://www.quim3ra.co.nr |
 | Claudia Kern | #A4F9E0 | (working on it) |
