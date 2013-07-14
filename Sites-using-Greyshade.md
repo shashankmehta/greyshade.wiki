@@ -166,3 +166,4 @@
 | mplewis | #052530 | [Blog: Kestrel Development](http://www.mplewis.com/octopress/)
 | Gufran | #5AA0A0 | Gufran
 | Jonas Anseeuw | #FF3333 | www.jns.me
+| mjwall | #0020C2 | wip
