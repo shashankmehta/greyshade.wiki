@@ -171,4 +171,4 @@
 | Graeme Bradbury | #009999 | blog.siliconshark.com
 | Maz-Dev | #B82E5C | maz-dev.cc
 | pkmishra | #1b63d0 | (working)
-| Karissa McKelvey | #2c3e50 | [blog.karissamck.com](http://blog.karissamck.com)
+| Karissa McKelvey | #f39c12 | [blog.karissamck.com](http://blog.karissamck.com)
