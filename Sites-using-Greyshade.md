@@ -173,3 +173,4 @@
 | pkmishra | #1b63d0 | (working)
 | Karissa McKelvey | #f39c12 | [blog.karissamck.com](http://blog.karissamck.com)
 | Eliot Fowler | #00B2FE | [Healthy Coding](http://cryptic-mountain-4593.herokuapp.com/)
+| Jamil Slim | #ed7811 | [My Blog - still working on it](http://itgeo.info/)
