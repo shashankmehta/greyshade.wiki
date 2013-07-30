@@ -1,7 +1,7 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
 | Alex Oberhauser | #4099ff | [Personal Entrepreneurship Blog](http://blog.alex-oberhauser.com)
-| Alex Oberhauser | #eb3414 | [Tech) Entrepreneurship Blog](http://koni84.github.io)
+| Corneliu Stanciu | #eb3414 | [ (Tech) Entrepreneurship Blog](http://koni84.github.io)
 | Gwyn Price | #F88017 | http://sportdocs.org |
 | Shashank Mehta | #2571B8 | [Blog - shashankmehta.in](http://shashankmehta.in) |
 | Tharshan M | #F15506 | [Blog - viperfx.github.io](http://viperfx.github.io) |
