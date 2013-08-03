@@ -181,3 +181,4 @@
 | BilalBudhani | #6B8E23 | [blog.bilalbudhani.me](http://blog.bilalbudhani.me)
 | Hafidz Nasruddin | #F76D00 | [Personal Page](http://www.hafidz.me)
 | Dariusz Parys | #E0A51B | [Personal Blog](http://writeline.io)
+| Jonathan Perkin | #268bd1 | [www.perkin.org.uk](http://www.perkin.org.uk/) (in progress)
