@@ -183,3 +183,4 @@
 | Dariusz Parys | #E0A51B | [Personal Blog](http://writeline.io)
 | Jonathan Perkin | #268bd1 | [www.perkin.org.uk](http://www.perkin.org.uk/) (in progress)
 | Zhao Wang | #3494e3 | [Personal Blog] (http://shuibl.github.io) (in progress)
+| Derron Simon | #14a9de | [dsimon.com](http://dsimon.com/blog)
