@@ -167,7 +167,7 @@
 | mabbl | #FF9500 | [mabbl's blog](http://mabbl.github.io)
 | mplewis | #052530 | [Blog: Kestrel Development](http://www.mplewis.com/octopress/)
 | Gufran | #5AA0A0 | Gufran
-| Jonas Anseeuw | #FF3333 | www.jns.me
+| Jonas Anseeuw | #10d177 | www.jns.me
 | mjwall | #0020C2 | wip
 | Graeme Bradbury | #009999 | blog.siliconshark.com
 | Maz-Dev | #B82E5C | maz-dev.cc
