@@ -186,3 +186,4 @@
 | Zhao Wang | #3494e3 | [Personal Blog] (http://shuibl.github.io) (in progress)
 | Derron Simon | #14a9de | [dsimon.com](http://dsimon.com/blog)
 | Cheng-Jun Wang | #333366 | http://chengjun.github.io/
+| Chad Chang | #6097CC | [http://chadchang.github.io/](http://chadchang.github.io/)
