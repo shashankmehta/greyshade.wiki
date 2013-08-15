@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Barry Hylton | #42b4ff | [Blog - Thinking in Binary](http://blhylton.com)
 | Alex Oberhauser | #4099ff | [Personal Entrepreneurship Blog](http://blog.alex-oberhauser.com)
 | Corneliu Stanciu | #eb3414 | [ (Tech) Entrepreneurship Blog](http://koni84.github.io)
 | Gwyn Price | #F88017 | http://sportdocs.org |
