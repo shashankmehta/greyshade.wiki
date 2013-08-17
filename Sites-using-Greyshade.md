@@ -190,3 +190,4 @@
 | Morten (klim8d) | #C14040 | http://blog.klim.im
 | Luca Casagrande | #3f9a0d | (work in progress)
 | Jay Cuthrell (Qthrul) | #FFFFFF | [http://fudge.org/](http://fudge.org/)
+| Zhengdong Jiang (xautjzd) | #4100ff | [http://xautjzd.github.io/](http://xautjzd.github.io/)
