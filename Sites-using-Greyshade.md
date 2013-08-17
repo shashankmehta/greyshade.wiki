@@ -189,3 +189,4 @@
 | Chad Chang | #6097CC | [http://chadchang.github.io/](http://chadchang.github.io/)
 | Morten (klim8d) | #C14040 | http://blog.klim.im
 | Luca Casagrande | #3f9a0d | (work in progress)
+| Jay Cuthrell (Qthrul) | #FFFFFF | [http://fudge.org/](http://fudge.org/)
