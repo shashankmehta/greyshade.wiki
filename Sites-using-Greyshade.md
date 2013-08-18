@@ -192,3 +192,4 @@
 | Jay Cuthrell (Qthrul) | #FFFFFF | [http://fudge.org/](http://fudge.org/)
 | Zhengdong Jiang (xautjzd) | #4100ff | [http://xautjzd.github.io/](http://xautjzd.github.io/)
 | Green Chiu | #1E9E5E | [http://greenchiu.github.io](http://greenchiu.github.io) 
+| TrustPath News | #2980b9 | http://news.trustpath.com
