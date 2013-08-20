@@ -196,3 +196,4 @@
 | Giridaran M. | #0C007D | http://ace03uec.github.io
 | Santhosh Vaiyapuri | #258ab8 | http://santhoshvai.github.io
 | William Bartley | #54a3ff | http://wbartley.github.io
+| Rohit Sinha | #19A3FF | [Work in progress](http://rohitsinha.herokuapp.com/)
