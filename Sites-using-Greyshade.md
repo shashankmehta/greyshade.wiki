@@ -189,6 +189,7 @@
 | Chad Chang | #6097CC | [http://chadchang.github.io/](http://chadchang.github.io/)
 | Morten (klim8d) | #C14040 | http://trampoline.klim.im
 | Luca Casagrande | #3f9a0d | (work in progress)
+| lexhn | #608ecc | (wip)
 | Jay Cuthrell (Qthrul) | #FFFFFF | [http://fudge.org/](http://fudge.org/)
 | Zhengdong Jiang (xautjzd) | #4100ff | [http://xautjzd.github.io/](http://xautjzd.github.io/)
 | Green Chiu | #1E9E5E | [http://greenchiu.github.io](http://greenchiu.github.io) 
