@@ -201,3 +201,4 @@
 | Tautvidas Sipavičius | #b85425 | [Tautvidas Sipavičius](http://tautvidas.com)
 | Late Night Dub Fight | #141A93 | [Late Night Dub Fight](http://latenightdubfight.com)
 | Dan Timmons | #2600FF | [dantimmons.net](http://www.dantimmons.net)
+| Alexis Chevalier | #2C8FFF | [heavenstar.github.io](http://heavenstar.github.io)
