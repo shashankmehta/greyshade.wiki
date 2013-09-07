@@ -206,3 +206,4 @@
 | Akihito Tamagawa | #dd1144 | [AngularJS Ninja](http://angularjsninja.com)
 | Greg Babiars | #1f8dd6 | [Greg Babiars](http://gregbabiars.com)
 | Chao Yunpeng | #00b7ff | (working on it)
+| Josh Cope | #2c364b | [Josh Cope](http://jcope2013.github.io)
