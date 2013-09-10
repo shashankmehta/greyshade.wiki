@@ -207,3 +207,4 @@
 | Greg Babiars | #1f8dd6 | [Greg Babiars](http://gregbabiars.com)
 | Chao Yunpeng | #00b7ff | (working on it)
 | Josh Cope | #2c364b | [Josh Cope](http://jcope2013.github.io)
+| Murali Raju| #193e24 | [Knowledge Mining](http://appliv.com)
