@@ -208,4 +208,4 @@
 | Chao Yunpeng | #00b7ff | (working on it)
 | Josh Cope | #2c364b | [Josh Cope](http://jcope2013.github.io)
 | Murali Raju| #193e24 | [Knowledge Mining](http://appliv.com)
-| James Tong| #000066 | http://jamesjtong.com |
+| James Tong| #7300f0 | http://jamesjtong.com |
