@@ -211,3 +211,5 @@
 | James Tong| #7300f0 | http://jamesjtong.com |
 | Arnaud Sellenet | #28a420 | http://demental.info/ |
 | Xin Chen | #7C4220 | [Shin's Blog](http://btxkenshin.github.io/)|
+| Jasine| #1E90FF | [Jasine's Blog](http://jasine.tk/)|
+
