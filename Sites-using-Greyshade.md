@@ -213,3 +213,4 @@
 | Xin Chen | #7C4220 | [Shin's Blog](http://btxkenshin.github.io/)|
 | Jasine| #1E90FF | [Jasine's Blog](http://jasine.tk/)|
 | Logan Hasson | #AFC9E8 | [logan computes](http://loganhasson.github.io)
+| Sam Lau | #255CFF | [samlau95.github.io](http://samlau95.github.io)
