@@ -215,3 +215,4 @@
 | Logan Hasson | #AFC9E8 | [logan computes](http://loganhasson.github.io)
 | Sam Lau | #255CFF | [samlau95.github.io](http://samlau95.github.io)
 | Jemus42 | #2C8EEE | [quantenbrot – blog](http://quantenbrot.de/blog/)
+| chewbranca | #51B9ED | [chewbranca.com](http://chewbranca.com)
