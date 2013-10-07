@@ -217,3 +217,4 @@
 | Jemus42 | #2C8EEE | [quantenbrot – blog](http://quantenbrot.de/blog/)
 | chewbranca | #51B9ED | [chewbranca.com](http://chewbranca.com)
 | Miguelgraz | #2E64FE | [miguelgraz.com](http://miguelgraz.com)
+| Daniel Chang | #DA4029 | [Dan's Code Blog](http://danielchangnyc.github.io/)
