@@ -104,7 +104,7 @@
 | Ryan Moser | #EBA75E | (working on it)
 | Greg Salt | #062440 | (working on it)
 | Alex Bradley | #2b025b | (working on it)
-| VictoryZhang | #8f8b19 | [Victory's Blog](http://woerwosi.com/Blog)
+| VictoryZhang | #8f8b19 | [Victory's Blog](http://woerwosi.com/blog/)
 | Richard Bishop | #de7812 | [Rubiquity](http://rubiquity.com)
 | Ikram Uddin | #009acc | (working on it)
 | Handrus Nogueira | #fd5100 | [Blog - handrus.com](http://www.handrus.com)
