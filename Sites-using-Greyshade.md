@@ -218,3 +218,4 @@
 | chewbranca | #51B9ED | [chewbranca.com](http://chewbranca.com)
 | Miguelgraz | #2E64FE | [miguelgraz.com](http://miguelgraz.com)
 | Daniel Chang | #DA4029 | [Dan's Code Blog](http://danielchangnyc.github.io/)
+| Anders Østhus | #7F30FF | [Anders' Blog](http://grapz.github.io/)
