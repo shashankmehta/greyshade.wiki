@@ -197,7 +197,7 @@
 | Giridaran M. | #0C007D | http://ace03uec.github.io
 | Santhosh Vaiyapuri | #258ab8 | http://santhoshvai.github.io
 | William Bartley | #54a3ff | http://wbartley.github.io
-| Rohit Sinha | #19A3FF | [Work in progress](http://rohitsinha.herokuapp.com/)
+| Rohit Sinha | #19A3FF | [Personal Website](http://rohitsinha.com/)
 | Tautvidas Sipavičius | #b85425 | [Tautvidas Sipavičius](http://tautvidas.com)
 | Late Night Dub Fight | #141A93 | [Late Night Dub Fight](http://latenightdubfight.com)
 | Dan Timmons | #2600FF | [dantimmons.net](http://www.dantimmons.net)
