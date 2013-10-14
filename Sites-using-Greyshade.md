@@ -219,3 +219,4 @@
 | Miguelgraz | #2E64FE | [miguelgraz.com](http://miguelgraz.com)
 | Daniel Chang | #DA4029 | [Dan's Code Blog](http://danielchangnyc.github.io/)
 | Anders Østhus | #7F30FF | [Anders' Blog](http://grapz.github.io/)
+| Andy Dyer | #92B83E | [Andy Dyer](http://andydyer.org)
