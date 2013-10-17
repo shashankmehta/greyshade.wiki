@@ -221,3 +221,4 @@
 | Anders Østhus | #7F30FF | [Anders' Blog](http://grapz.github.io/)
 | Andy Dyer | #92B83E | [Andy Dyer](http://andydyer.org)
 | Rob Uridge | #FF530D | (work in progress, will update link when live)
+| Alex Russell | #ef7522 | [Alex Russell's Blog](http://alexrussell.me.uk/)
