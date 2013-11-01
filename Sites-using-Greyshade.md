@@ -141,7 +141,7 @@
 | Manu S Ajith | #373848 | [Codingarena](http://Blog.codingarena.in) (In Progress)
 | Mike Munroe | #093b44 | [Blog.munroegroupsolutions.com](http://Blog.munroegroupsolutions.com) (In Progress)
 | Qing Wang | #DB4105 | (In Progress)
-| Gerard Martin | #DB4DDB | (in progress)
+| Gerard Martin | #DB4DDB | [Data Processing Club](http://gm.me.uk)
 | Adam Magan | #3f79e1 | (Work in Progress)
 | Julian Garcia | #0D589E | juliangarcia.github.io
 | Dimiter Shalvardjiev | #990033 | jinx.bot.nu
