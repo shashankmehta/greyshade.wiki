@@ -227,3 +227,4 @@
 | Nigel Cleland | #D6D60B | (work in progress)
 |Faizaan Shamsi | #e1dfa7 | (http://faizaanshamsi.github.io)
 |Grayson Chao | #b78727 | [gchao the blog](http://graysonchao.github.io)
+|Navy Cheng | #336633 | [navy's blog](http://NavySPACE.net)
