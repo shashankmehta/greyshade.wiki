@@ -228,4 +228,4 @@
 |Faizaan Shamsi | #e1dfa7 | (http://faizaanshamsi.github.io)
 |Grayson Chao | #b78727 | [gchao the blog](http://graysonchao.github.io)
 |Navy Cheng | #336633 | [navy's blog](http://NavySPACE.net)
-| Cloay | #33CC33 | [CLoay's blog](http://cloay.github.io)
+| Cloay | #33CC33 | [Cloay's blog](http://cloay.github.io)
