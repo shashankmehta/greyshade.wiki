@@ -229,3 +229,4 @@
 |Grayson Chao | #b78727 | [gchao the blog](http://graysonchao.github.io)
 |Navy Cheng | #336633 | [navy's blog](http://NavySPACE.net)
 | Cloay | #33CC33 | [Cloay's blog](http://cloay.github.io)
+| Simon Dickson | #FF78D6 | [simonhdickson.github.io](http://simonhdickson.github.io/)
