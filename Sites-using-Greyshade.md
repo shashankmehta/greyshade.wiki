@@ -231,4 +231,4 @@
 | Cloay | #33CC33 | [Cloay's blog](http://cloay.github.io)
 | Simon Dickson | #FF78D6 | [simonhdickson.github.io](http://simonhdickson.github.io/)
 | Ramesh Sampath | #1292CE | (working on it)
-| Adam | #144a63 | [http://aspiring-programmer.herokuapp.com/]
+| Adam | #144a63 | [The Aspiring Programmer](http://aspiring-programmer.herokuapp.com/) |
