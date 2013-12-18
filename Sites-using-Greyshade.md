@@ -239,3 +239,4 @@
 | Marcus Rehm | #FA7419| [working on it](http://marcusrehm.github.io/)
 | Dermot Haughey | #99CCFF | [Dermot Haughey's Blog](http://exquisitecoops.com)
 | Daniele Stroppa | #415DCC | [Work in progress](http://dstroppa.github.io)
+| Trey Walker | #D38C5A | (Working on it)
