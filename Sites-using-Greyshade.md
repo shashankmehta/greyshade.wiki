@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Bruno Wu | #3A76CA | [Codex](http://wubr2000.github.io) |
 | J. B. Rainsberger | #e36877 | [The Code Whisperer](http://blog.thecodewhisperer.com) |
 | Barry Hylton | #42b4ff | [Blog - Thinking in Binary](http://blhylton.com)
 | Alex Oberhauser | #4099ff | [Personal Entrepreneurship Blog](http://Blog.alex-oberhauser.com)
