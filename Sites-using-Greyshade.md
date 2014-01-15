@@ -243,4 +243,4 @@
 | Trey Walker | #D38C5A | (Working on it)
 | Lawrence Sun | #08f | (Working on it)
 | Gerard Martin | #8D6BE0 | WIP
-| HeQingbao | #376BC9 | [Just a blog](http://www.heqingbao.com)
+| HeQingbao | #FF6600 | [Just a blog](http://www.heqingbao.com)
