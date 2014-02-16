@@ -246,3 +246,4 @@
 | HeQingbao | #FF6600 | [Just a blog](http://www.heqingbao.com)
 | Lemon | #888888 | [Lemon's Blog](http://lianming.info)
 | Easy Active Record | #469b9e | [Easy Active Record](http://www.easyactiverecord.com/)
+| Harry Whelchel| #228B22 | [Blog](www.hwhelchel.com)
