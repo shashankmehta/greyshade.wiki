@@ -248,3 +248,4 @@
 | Easy Active Record | #469b9e | [Easy Active Record](http://www.easyactiverecord.com/)
 | Harry Whelchel| #228B22 | [Blog](www.hwhelchel.com)
 | Mitja Bezenšek | #333333 | [Blog] (bezensek.com)
+| Antonio Muñiz | #FFD200 | [Blog] (amuniz.github.io)
