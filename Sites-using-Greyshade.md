@@ -249,3 +249,4 @@
 | Harry Whelchel| #228B22 | [Blog](www.hwhelchel.com)
 | Mitja Bezenšek | #333333 | [Blog] (bezensek.com)
 | Antonio Muñiz | #FFD200 | [Blog] (amuniz.github.io)
+| Tim Richard | #1066AD | (Working on it)
