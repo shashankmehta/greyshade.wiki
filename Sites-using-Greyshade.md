@@ -250,3 +250,4 @@
 | Mitja Bezenšek | #333333 | [Blog] (bezensek.com)
 | Antonio Muñiz | #FFD200 | [Blog] (amuniz.github.io)
 | Tim Richard | #1066AD | (Working on it)
+| Jitang Hu | #b02727 | [Blog - Jitang Hu] (http://jitanghu.me)
