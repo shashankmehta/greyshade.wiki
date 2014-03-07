@@ -251,3 +251,4 @@
 | Antonio Muñiz | #FFD200 | [Blog] (amuniz.github.io)
 | Tim Richard | #1066AD | (Working on it)
 | Jitang Hu | #b02727 | [Blog - Jitang Hu] (http://jitanghu.me)
+| Stephen Aument | #404D70 | [Blog](http://stephenaument.github.io)
