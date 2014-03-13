@@ -1,6 +1,5 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
-| odang | #63B8FF | [odang](http://odang.github.io) |
 | Rajat Khanduja | #404D74 | [Rajat Khanduja](http://rajatkhanduja.com) |
 | Bruno Wu | #3A76CA | [Codex](http://wubr2000.github.io) |
 | J. B. Rainsberger | #e36877 | [The Code Whisperer](http://blog.thecodewhisperer.com) |
