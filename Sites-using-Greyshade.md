@@ -254,3 +254,4 @@
 | Jitang Hu | #b02727 | [Blog - Jitang Hu] (http://jitanghu.me)
 | Stephen Aument | #404D70 | [Blog](http://stephenaument.github.io)
 | Krzysztof Zabłocki | #2571B8 | [Blog](http://merowing.info)
+| Metrekare.com | #5cb85c | [Metrekare.com Developer Blog](http://devs.metrekare.com)
