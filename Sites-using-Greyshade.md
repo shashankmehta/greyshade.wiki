@@ -255,4 +255,4 @@
 | Stephen Aument | #404D70 | [Blog](http://stephenaument.github.io)
 | Krzysztof Zabłocki | #2571B8 | [Blog](http://merowing.info)
 | Metrekare.com | #5cb85c | [Metrekare.com Developer Blog](http://devs.metrekare.com)
-| Carlisia Campos | #aea78f | [Blog](http://grokkingtech.io)
+| Carlisia Campos | #aea78f | [grokkingtech.io](http://grokkingtech.io)
