@@ -259,3 +259,4 @@
 | Carlisia Campos | #aea78f | [grokkingtech.io](http://grokkingtech.io)
 | Telegram S | #5879a0 | (Work in progress)
 | Byron Gibson | #003399 | [expectedpayoff.com](http://expectedpayoff.com)
+| Ken Crocken | #82b8d0 | [kencrocken.github.io](http://kencrocken.github.io)
