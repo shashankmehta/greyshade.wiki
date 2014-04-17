@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Sankalp Agrawal | #15AD9F | [Sankalp Agrawal Blog](http://www.sankalpagrawal.com/blog) |
 | Akhil Indurti | #99cc00 | Work in Progress [Design & Development](http://aindurti.github.io/) |
 | Rajat Khanduja | #404D74 | [Rajat Khanduja](http://rajatkhanduja.com) |
 | Bruno Wu | #3A76CA | [Codex](http://wubr2000.github.io) |
