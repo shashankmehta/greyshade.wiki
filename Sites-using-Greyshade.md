@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| JamesXu | #99CC00 | [MobileXu Blog](http://xujinyang.github.io) |
 | Sankalp Agrawal | #15AD9F | [Sankalp Agrawal Blog](http://www.sankalpagrawal.com/blog) |
 | Akhil Indurti | #99cc00 | Work in Progress [Design & Development](http://aindurti.github.io/) |
 | Rajat Khanduja | #404D74 | [Rajat Khanduja](http://rajatkhanduja.com) |
