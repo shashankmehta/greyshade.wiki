@@ -2,7 +2,7 @@
 | :-------: | :-------------: | :---: |
 | JamesXu | #99CC00 | [MobileXu Blog](http://xujinyang.github.io) |
 | Sankalp Agrawal | #15AD9F | [Sankalp Agrawal Blog](http://www.sankalpagrawal.com/blog) |
-| Akhil Indurti | #99cc00 | Work in Progress [Design & Development](http://aindurti.github.io/) |
+| Akhil Indurti | #99cc00 | [Design & Development](http://aindurti.github.io/) |
 | Rajat Khanduja | #404D74 | [Rajat Khanduja](http://rajatkhanduja.com) |
 | Bruno Wu | #3A76CA | [Codex](http://wubr2000.github.io) |
 | J. B. Rainsberger | #e36877 | [The Code Whisperer](http://blog.thecodewhisperer.com) |
