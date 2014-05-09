@@ -267,3 +267,4 @@
 |Matthias Feys | #4310DB |[soon...](http://fematich.github.io/)
 |Roberto Teixeira| #f88016 | [robteix dot com](http://robteix.com)
 |Scott Smith| #e65c00 | [scottksmith.com](http://scottksmith.com)
+|Richie Min| #dd1133 | [Richie's Blog](http://minruiqi.com)
