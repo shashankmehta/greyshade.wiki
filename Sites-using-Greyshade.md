@@ -268,4 +268,4 @@
 |Roberto Teixeira| #f88016 | [robteix dot com](http://robteix.com)
 |Scott Smith| #e65c00 | [scottksmith.com](http://scottksmith.com)
 |Richie Min| #dd1133 | [Richie's Blog](http://minruiqi.com)
-|Thejdeep Gudivada| #122A36 [Thejdeep's Blog](http://thejdeep.github.io)
+|Thejdeep Gudivada| #122A36 |[Thejdeep's Blog](http://thejdeep.github.io)
