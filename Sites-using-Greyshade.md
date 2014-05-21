@@ -269,4 +269,4 @@
 |Scott Smith| #e65c00 | [scottksmith.com](http://scottksmith.com)
 |Richie Min| #dd1133 | [Richie's Blog](http://minruiqi.com)
 |Thejdeep Gudivada| #122A36 |[Thejdeep's Blog](http://thejdeep.github.io)
-|Rahul Gupta| #F155DD | (working on it)
+|Rahul Gupta| #279C6D | (working on it)
