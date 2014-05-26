@@ -270,4 +270,4 @@
 |Richie Min| #dd1133 | [Richie's Blog](http://minruiqi.com)
 |Thejdeep Gudivada| #122A36 |[Thejdeep's Blog](http://thejdeep.github.io)
 |Rahul Gupta| #279C6D | (working on it)
-|Alvar Maciel| #D9534F | [Acerca de la Educación](acercadelaeducacion.github.io)
+|Alvar Maciel| #3276B1 | [Acerca de la Educación](acercadelaeducacion.github.io)
