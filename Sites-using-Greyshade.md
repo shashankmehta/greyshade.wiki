@@ -272,5 +272,5 @@
 | Rahul Gupta| #279C6D | (working on it)
 | Alvar Maciel| #3276B1 | [Acerca de la Educación](acercadelaeducacion.github.io)
 | WillyG Productions | #dc322f | [WillyG Productions Blog](http://willyg302.github.io/blog/)
-| jamcut | #4c4c4c | (not published, will update link)
+| jamcut | #4c4c4c | [jamcut.github.io] (http://jamcut.github.io)
 | Whatever Blog | #7EB6FF | [Whatever Blog](http://vaysman.github.io)
