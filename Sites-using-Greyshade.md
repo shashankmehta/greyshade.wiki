@@ -274,3 +274,4 @@
 | WillyG Productions | #dc322f | [WillyG Productions Blog](http://willyg302.github.io/blog/)
 | jamcut | #4c4c4c | [jamcut.github.io] (http://jamcut.github.io)
 | Whatever Blog | #7EB6FF | [Whatever Blog](http://vaysman.github.io)
+| Daya Henry | #1ba1e2 | [henry's blog](http://changchen.me)
