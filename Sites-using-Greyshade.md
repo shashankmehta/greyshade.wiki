@@ -275,3 +275,4 @@
 | jamcut | #4c4c4c | [jamcut.github.io] (http://jamcut.github.io)
 | Whatever Blog | #7EB6FF | [Whatever Blog](http://vaysman.github.io)
 | Henry Daya | #1ba1e2 | [henry's blog](http://changchen.me)
+| Spencer Lynn | #0066CC | [Blog](http://spencerlynn.com)
