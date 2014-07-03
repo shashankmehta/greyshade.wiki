@@ -277,3 +277,4 @@
 | Henry Daya | #1ba1e2 | [henry's blog](http://changchen.me)
 | Spencer Lynn | #0066CC | [Blog](http://spencerlynn.com)
 | iamlll |#6699FF|
+| Jonas Lüthke | #760d0d | [Developer's blog](http://joluet.github.io/)
