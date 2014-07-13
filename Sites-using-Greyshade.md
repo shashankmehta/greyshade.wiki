@@ -279,3 +279,4 @@
 | iamlll |#6699FF|
 | Jonas Lüthke | #760d0d | [Developer's blog](http://joluet.github.io/)
 | James Nugent | #006699 | (Working on it)
+| Manuel Scapolan | #2077b2 | (working on it)
