@@ -281,3 +281,4 @@
 | James Nugent | #006699 | (Working on it)
 | Manuel Scapolan | #2077b2 | (working on it)
 | Chaos.Tong | #76050d | [ChaosTong's Blog](http://chaostong.github.io/)
+| Andreas Kleiber | #9ab886 | http://blog.andiwand.net/ |
