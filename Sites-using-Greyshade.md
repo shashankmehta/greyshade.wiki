@@ -15,6 +15,7 @@
 | Mike Murray | #DD4814 | [Blog - mkmurray.com](http://mkmurray.com) |
 | Leandro Ferreira | #669956 | [Blog - leandrosf.com](http://leandrosf.com) |
 | Wesley Workman | #E1563F | (not deployed yet, will update link soon) |
+| Vcitor Young | #1863A1 | (not deployed yet, will update link soon) |
 | Ramesh Sampath | #993300 | (working on it) |
 | Tom Purl | #FF8C00 | http://tompurl.com |
 | Roger Ji | #846688 | [Blog - Roger Ji](http://bugreg.github.com) |
