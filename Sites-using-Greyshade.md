@@ -285,3 +285,4 @@
 | Andreas Kleiber | #9ab886 | http://blog.andiwand.net/ |
 | Ashley Blewer | #3399ff | [Blog](http://ablwr.github.io) |
 | Vishnu Rajeevan | #e51c23 | vishnurajeevan.com
+| phillc | #0000FF | phillc.com
