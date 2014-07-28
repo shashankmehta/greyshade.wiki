@@ -286,3 +286,4 @@
 | Ashley Blewer | #3399ff | [Blog](http://ablwr.github.io) |
 | Vishnu Rajeevan | #e51c23 | vishnurajeevan.com
 | phillc | #0000FF | phillc.com
+| Maciej Kus | #991F00 | [maciejkus.com](http://maciejkus.com)
