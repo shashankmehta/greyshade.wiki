@@ -124,7 +124,7 @@
 | Cho Kim | #6A7F97 | (working on it)
 | Josh Wilson | #028482 | [jwils.me](http://jwils.me)
 | Rodolfo Ferreira | #4DA83A | [rodolfoferreira.com.br](http://rodolfoferreira.com.br)
-| Ryan Jones | #34CCFE | (working on it)
+| Ryan Jones | #34CCFE | [ryanjones.io](http://ryanjones.io)
 | Frederico Spengler | #52AEFF | [Fred's Coding Blog](http://fspengler.github.io)
 | Nick Hammond | #61b329 | [Nick Hammond](http://www.nickhammond.com)
 | Alec Turnbull | #e95014 | [Alec Turnbull](http://www.alecturnbull.com)
