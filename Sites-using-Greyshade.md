@@ -288,3 +288,4 @@
 | phillc | #0000FF | phillc.com
 | Maciej Kus | #991F00 | [maciejkus.com](http://maciejkus.com)
 | Alex Onsager | #5ab3f6 | [Blog](http://alexonsager.net)
+| Álvaro Serrano | #65a672 | (Working on it)
