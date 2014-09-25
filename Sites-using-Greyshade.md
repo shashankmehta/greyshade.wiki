@@ -167,7 +167,6 @@
 | Sleepless Byte | #D32735 | [Blog - sleeplessbyte.com](http://sleeplessbyte.com/) by Derk-Jan Karrenbeld
 | Lars Cromley | #D55B2C | [paniksrvr.info - coming soon] (http://paniksrvr.info/) by Lars Cromley
 | Endy Muhardin | #3AA1BF | [Blog Endy : endy.muhardin.com](http://endy.muhardin.com)
-| Nathan Shaughnessy | #1B3B8C | [www.synacron.com](http://www.synacron.com/)
 | Eric Gong | #1D1F21 | egong.github.io |
 | Chris Keele | #762EB2 | [Blog: chriskeele.com](http://chriskeele.com)
 | Stefan Legien | #0D6AFF | [Blog.workdsk.de](http://Blog.workdsk.de)
