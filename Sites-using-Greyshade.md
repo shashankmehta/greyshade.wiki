@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Canvas Hsu | #2893e3 | [Canvas's Blog](http://gogocav.github.io) |
 | JamesXu | #99CC00 | [MobileXu Blog](http://xujinyang.github.io) |
 | Sankalp Agrawal | #15AD9F | [Sankalp Agrawal Blog](http://www.sankalpagrawal.com/blog) |
 | Akhil Indurti | #99cc00 | [Design & Development](http://aindurti.github.io/) |
