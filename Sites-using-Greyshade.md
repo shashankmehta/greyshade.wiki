@@ -291,4 +291,4 @@
 | Álvaro Serrano | #65a672 | (Working on it)
 | HelloAllan | #4D98D1 | (Working on it) |
 | ssqjd's Blog | #5ab3f6 | [Blog](http://ssqjd.github.io) | #5ab3f6 | [Blog](http://ssqjd.github.io)
-| Scipiades Ármin | #5c246e | [Blog](http://botffy.github.io/)
+| Scipiades Ármin | #782295 | [Blog](http://botffy.github.io/)
