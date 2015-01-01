@@ -3,7 +3,7 @@
 | Canvas Hsu | #2893e3 | [Canvas's Blog](http://gogocav.github.io) |
 | JamesXu | #99CC00 | [MobileXu Blog](http://xujinyang.github.io) |
 | Sankalp Agrawal | #15AD9F | [Sankalp Agrawal Blog](http://www.sankalpagrawal.com/blog) |
-| Raj Agrawal |#BDC0C3 |[Raj Agrawal's Blog]() http://www.rajagrawal.com/blog)|
+| Raj Agrawal |#BDC0C3 |[Raj Agrawal's Blog](http://www.rajagrawal.com/blog)|
 | Akhil Indurti | #99cc00 | [Design & Development](http://aindurti.github.io/) |
 | Rajat Khanduja | #404D74 | [Rajat Khanduja](http://rajatkhanduja.com) |
 | Bruno Wu | #3A76CA | [Codex](http://wubr2000.github.io) |
