@@ -286,7 +286,7 @@
 | Andreas Kleiber | #9ab886 | http://blog.andiwand.net/ |
 | Ashley Blewer | #3399ff | [Blog](http://ablwr.github.io) |
 | Vishnu Rajeevan | #e51c23 | vishnurajeevan.com
-| phillc | #0000FF | phillc.com
+| phillc | #0000FF | [phillc.com](phillc.com)
 | Maciej Kus | #991F00 | [maciejkus.com](http://maciejkus.com)
 | Alex Onsager | #5ab3f6 | [Blog](http://alexonsager.net)
 | Álvaro Serrano | #65a672 | (Working on it)
