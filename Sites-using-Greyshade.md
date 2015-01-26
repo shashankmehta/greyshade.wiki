@@ -294,3 +294,4 @@
 | ssqjd's Blog | #5ab3f6 | [Blog](http://ssqjd.github.io) | #5ab3f6 | [Blog](http://ssqjd.github.io)
 | Scipiades Ármin | #782295 | [Blog](http://botffy.github.io/)
 | Sam Harwell | #2d7794 | (Working on it) |
+| Ji MengDi | #5E96CA | [Blog](http://sylenthwave.me)
