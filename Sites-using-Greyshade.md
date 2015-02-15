@@ -295,3 +295,4 @@
 | Scipiades Ármin | #782295 | [Blog](http://botffy.github.io/)
 | Sam Harwell | #2d7794 | (Working on it) |
 | Ji Mengdi | #5E96CA | [sylenthwave.me](http://sylenthwave.me)
+| Marcin Koziński | #03A9F4 | http://marcin-kozinski.github.io/
