@@ -296,3 +296,4 @@
 | Sam Harwell | #2d7794 | (Working on it) |
 | Ji Mengdi | #5E96CA | [sylenthwave.me](http://sylenthwave.me)
 | Marcin Koziński | #03A9F4 | http://marcin-kozinski.github.io/
+| Forrest Wang | #2893e3 | [Forrest's Blog](http://devforrestwang.github.io/) |
