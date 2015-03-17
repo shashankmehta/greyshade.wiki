@@ -298,3 +298,4 @@
 | Marcin Koziński | #03A9F4 | http://marcin-kozinski.github.io/
 | Forrest Wang | #2893e3 | [Forrest's Blog](http://devforrestwang.github.io/) |
 | Darknighten | #009ACD | [Darknighten's Cave](http://darknighten.github.io/) |
+| Mr.Chens | #3333FF | [Mr.Chen Blog](http://mrchens.github.io/) |
