@@ -302,3 +302,4 @@
 | Yumeng Li | #E88337 | [Yumeng's Blog](http://liyumeng.github.io/) |
 | JiaW Li | #66FFF6 | [JiaW's Blog](http://kcot.github.io/) |
 | 東京日記 | #e00040 | [東京日記](http://takashimatsuda.github.io) |
+| 笨跑的一刀 | #E88337 | [笨跑的一刀](http://yidao620c.github.io/) |
