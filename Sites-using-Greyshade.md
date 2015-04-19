@@ -1,6 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
-| 笨跑的一刀 | #E88337 | [笨跑的一刀](http://yidao620c.github.io/) |
+| 笨跑的一刀 | #3F7EB8 | [笨跑的一刀](http://yidao620c.github.io/) |
 | Canvas Hsu | #2893e3 | [Canvas's Blog](http://gogocav.github.io) |
 | JamesXu | #99CC00 | [MobileXu Blog](http://xujinyang.github.io) |
 | Sankalp Agrawal | #15AD9F | [Sankalp Agrawal Blog](http://www.sankalpagrawal.com/blog) |
