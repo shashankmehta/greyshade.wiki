@@ -306,3 +306,4 @@
 | 東京日記 | #e00040 | [東京日記](http://takashimatsuda.github.io) |
 | 利伯蒂的远征记录 | #EE8800 | [利伯蒂的远征记录](http://pixyonly.github.io/) |
 | Ligol | #64DD17 | (Working on it) |
+| Duy Truong | #912116 | [Duy Truong's blog](http://duytruong.github.io/) |
