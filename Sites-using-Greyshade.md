@@ -308,3 +308,4 @@
 | Ligol | #64DD17 | (Working on it) |
 | Duy Truong | #912116 | [Duy Truong's blog](http://duytruong.github.io/) |
 | Maria Rivas | #0080FF | [mariarivas.me](http://mariarivas.me) |
+| 好好单调 | blue | [好好单调](http://monotone.github.io) |
