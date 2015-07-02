@@ -309,3 +309,4 @@
 | Duy Truong | #912116 | [Duy Truong's blog](http://duytruong.github.io/) |
 | Maria Rivas | #0080FF | [mariarivas.me](http://mariarivas.me) |
 | 好好单调 | blue | [好好单调](http://monotone.github.io) |
+| Great Lakes Baroque | #005298 | [GLB](http://great-lakes-baroque.github.io)
