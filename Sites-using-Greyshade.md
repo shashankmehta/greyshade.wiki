@@ -311,3 +311,4 @@
 | 好好单调 | blue | [好好单调](http://monotone.github.io) |
 | Great Lakes Baroque | #005298 | [GLB](http://great-lakes-baroque.github.io)
 | 逍遥生 | #90EE90 | [逍遥生](http://bruce92.github.io) |
+| daya0576| #1ba1e2 | [daya0576](http://changchen.me/)
