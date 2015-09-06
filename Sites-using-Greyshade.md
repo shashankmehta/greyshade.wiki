@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Lori Ortiz | #f41a37; | [livemag](http://livemag.org) |
 | tuzr| #FE2E64 | [tuzr's blog](http://tuzr.github.io/) |
 | 笨跑的一刀 | #3F7EB8 | [笨跑的一刀](http://yidao620c.github.io/) |
 | Canvas Hsu | #2893e3 | [Canvas's Blog](http://gogocav.github.io) |
