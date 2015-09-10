@@ -315,3 +315,4 @@
 | 逍遥生 | #90EE90 | [逍遥生](http://bruce92.github.io) |
 | daya0576| #1ba1e2 | [daya0576](http://changchen.me/)
 | Elliot Abrams | #95CAE4 | [The Gates](https://portunes.github.io) |
+| Saygın Burak Sevinç | #286D59 | [sayginburak](https://sayginburak.com) |
