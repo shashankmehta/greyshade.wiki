@@ -316,3 +316,4 @@
 | daya0576| #1ba1e2 | [daya0576](http://changchen.me/)
 | Elliot Abrams | #95CAE4 | [The Gates](https://portunes.github.io) |
 | Saygın Burak Sevinç | #286D59 | [sayginburak](https://sayginburak.com) |
+| 晴风村少年 | #CC2EFA | [晴风村日记](https://xupengss08.github.io/) |
