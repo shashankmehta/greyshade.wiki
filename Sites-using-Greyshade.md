@@ -1,6 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
-| Shem Magnezi | #2571B8; | [80/20](http://shem8.github.io) |
+| Shem Magnezi | #2571B7 | [80/20](http://shem8.github.io) |
 | Lori Ortiz | #f41a37; | [livemag](http://reviews.livemag.org) |
 | tuzr| #FE2E64 | [tuzr's blog](http://tuzr.github.io/) |
 | 笨跑的一刀 | #3F7EB8 | [笨跑的一刀](http://yidao620c.github.io/) |
