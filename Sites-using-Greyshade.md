@@ -208,7 +208,6 @@
 | Green Chiu | #1E9E5E | [http://greenchiu.github.io](http://greenchiu.github.io) 
 | TrustPath News | #2980b9 | http://news.trustpath.com
 | Giridaran M. | #0C007D | http://ace03uec.github.io
-| Santhosh Vaiyapuri | #258ab8 | http://santhoshvai.github.io
 | William Bartley | #54a3ff | http://wbartley.github.io
 | Rohit Sinha | #19A3FF | [Personal Website](http://rohitsinha.com/)
 | Tautvidas Sipavičius | #b85425 | [Tautvidas Sipavičius](http://tautvidas.com)
