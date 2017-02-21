@@ -319,3 +319,4 @@
 | 晴风村少年 | #CC2EFA | [晴风村日记](https://xupengss08.github.io/) |
 | cighao | #9fc5e8 | [cighao]() |
 | Runge Zhai | #123456 | [Runge Zhai's personal blog](http://rungezhai.github.io/) |
+| Alvaro Saavedra | #FFBD15 | [Alvaro Saavedra personal blog](https://radbug.blog)|
