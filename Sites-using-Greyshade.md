@@ -320,3 +320,4 @@
 | cighao | #9fc5e8 | [cighao]() |
 | Runge Zhai | #123456 | [Runge Zhai's personal blog](http://rungezhai.github.io/) |
 | Alvaro Saavedra | #FFBD15 | [Alvaro Saavedra personal blog](https://radbug.blog)|
+| 洪偉| #6FA2CB | [偉恩與咖啡](http://wayneh.tw)|
