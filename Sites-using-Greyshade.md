@@ -1,5 +1,6 @@
 | Blog name | Highlight color | Link  |
 | :-------: | :-------------: | :---: |
+| Programmers Blog | #3f3f3f | Working pn it
 | Shem Magnezi | #2571B7 | [80/20](http://shem8.github.io) |
 | Lori Ortiz | #f41a37; | [livemag](http://reviews.livemag.org) |
 | tuzr| #FE2E64 | [tuzr's blog](http://tuzr.github.io/) |
